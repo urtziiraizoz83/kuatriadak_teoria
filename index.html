@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuatriaden teoria</title>
+<meta name="claude:search" content="Página de teoría sobre las cuatríadas (acordes de séptima) en euskera y castellano. Explica cómo se construyen por terceras o como tríada más séptima, deja elegir fundamental, tipo e inversión para verlas en el pentagrama y en un teclado y escucharlas, y resume en una tabla sus funciones más comunes en la armonía tonal funcional clásica. Aspecto moderno en tonos ocres.">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="stylesheet" href="css/estiloa.css?v=2">
+</head>
+<body>
+<header class="top"><div class="wrap bar"><h1 data-t="title"></h1>
+  <div class="lang" role="group" aria-label="Hizkuntza / Idioma"><button type="button" data-lang="eu">Euskara</button><button type="button" data-lang="es">Castellano</button></div></div></header>
+<main class="wrap">
+  <section>
+    <h2 data-t="buildTitle"></h2>
+    <div class="two"><p data-t="build1"></p><p data-t="build2"></p></div>
+    <div class="types" id="types"></div>
+    <p class="hint" data-t="buildKey"></p>
+  </section>
+
+  <section class="lab">
+    <h2 data-t="labTitle"></h2>
+    <div class="choose">
+      <fieldset><legend data-t="root"></legend><div class="roots" id="roots"></div></fieldset>
+      <div><fieldset><legend data-t="type"></legend><div class="kinds" id="kinds"></div></fieldset>
+      <fieldset><legend data-t="inv"></legend><div class="invs" id="invs"></div></fieldset></div>
+    </div>
+    <div class="now"><h3 id="name" aria-live="polite"></h3><p id="desc"></p>
+      <button type="button" id="play" class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z" fill="currentColor"/></svg><span data-t="play"></span></button></div>
+    <p class="hint" id="swap" role="status" hidden></p>
+    <div class="view"><div id="staff"></div><div><div id="kbd"></div><p class="legend"><span><i></i><span data-t="rootMark"></span></span><span data-t="members"></span></p></div></div>
+  </section>
+
+  <section>
+    <h2 data-t="funTitle"></h2>
+    <p class="lead" data-t="funLead"></p>
+    <table id="fun"></table>
+    <p class="hint" data-t="funKey"></p>
+  </section>
+</main>
+<script src="js/glifoak.js?v=1"></script>
+<script src="js/akordeak.js?v=1"></script>
+<script src="js/teoria.js?v=2"></script>
+</body>
+</html>
