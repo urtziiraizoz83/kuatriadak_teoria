@@ -1,0 +1,1 @@
+# kuatriadak_teoria
